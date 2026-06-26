@@ -1,0 +1,45 @@
+#Freddy {
+    border-radius: 16px;
+    position: absolute;
+    left: 50%;
+    transform: translate(-50%)
+    
+}
+
+#Freddyw {
+    text-align: center;
+}
+#Submitbutton {
+    padding: 16px;
+    background-color: greenyellow;
+    border: black;
+    border-radius: 16px;s
+    cursor: pointer;
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 15px;
+}
+
+#usernamebox {
+    display: block;
+  margin-bottom: 15px;
+  margin: 15px;
+}
+
+#passwordbox {
+    display: block;
+  margin-bottom: 15px;
+  margin: 15px;
+}
+
+#contactbutton {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    padding: 15px;
+    cursor: pointer;
+
+}
